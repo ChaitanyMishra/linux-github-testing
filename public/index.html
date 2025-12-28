@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>URL Shortener</h1>
+      <p class="tagline">Quickly shorten links — copy, share, and reuse.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="form" class="shorten-form" aria-label="Shorten URL">
+      <div class="input-row">
+        <input id="url" type="url" placeholder="https://example.com" required aria-label="URL to shorten" />
+        <button id="submit" type="submit" class="btn primary">Shorten</button>
+      </div>
+      <div class="help">Tip: include <code>https://</code> for best results</div>
+    </form>
+
+    <div id="output" class="output" aria-live="polite"></div>
+
+    <section class="history" aria-labelledby="history-heading">
+      <h2 id="history-heading">Recent</h2>
+      <ul id="historyList" class="history-list"></ul>
+      <div class="history-actions"><button id="clearHistory" class="btn">Clear history</button></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="assertive"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
